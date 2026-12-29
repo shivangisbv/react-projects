@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.todoList-container{
+    display: flex;
+    flex-direction: column;
+    gap:20px
+}
+.todo-input{
+    display: flex;
+    width:100%;
+    height: 30px;
+    border:1px solid #ccc;
+    border-radius: 5px;
+    padding:5px;
+    cursor: pointer;
+}
+.todolist-btn{
+    width:100%;
+    /* height:30px; */
+    border:1px solid #ccc;
+    border-radius: 5px;
+    background-color: aquamarine;
+    cursor: pointer;
+}
+.todolist-clear-btn{
+    width:100%;
+    /* height:30px; */
+    border:1px solid #ccc;
+    border-radius: 5px;
+    background-color: aquamarine;
+    cursor: pointer;
+    /* padding: auto; */
+}
+.todalist-list{
+    text-decoration: none;
+    list-style: none;
+}
+.todolist-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height:50px;
+    border:1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px;
+    background-color: blueviolet;
+}
+span{
+    color: white;
+    font-size:20px;
+    font-weight:600;
+}
